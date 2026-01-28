@@ -1,0 +1,9 @@
+# Global system parameters
+
+max_iterations: 10  # Maximum number of iterations for the pipeline
+batch_size: 32  # Batch size for processing
+log_level: "INFO"  # Logging level (DEBUG, INFO, WARNING, ERROR)
+enable_caching: true  # Whether to enable caching
+persona_evolution_enabled: true  # Enable persona evolution through feedback
+deterministic_mode: true  # Ensure deterministic outputs for reproducibility
+air_gapped_mode: true  # Operate in air-gapped mode for security

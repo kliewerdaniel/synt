@@ -1,0 +1,15 @@
+# Local model configuration
+
+model_name: "llama3.2"  # Name of the Ollama model to use
+temperature: 0.1       # Temperature for generation (0.0 to 1.0)
+max_tokens: 2000       # Maximum tokens to generate
+api_endpoint: "http://localhost:11434"  # Ollama API endpoint
+seed: 42              # Seed for deterministic generation
+top_p: 0.9            # Top-p sampling parameter
+frequency_penalty: 0.0 # Frequency penalty to reduce repetition
+presence_penalty: 0.0  # Presence penalty to encourage new topics
+
+# Model selection for different tasks
+reasoning_model: "llama3.2"      # Model for reasoning tasks
+generation_model: "llama3.2"     # Model for text generation
+evaluation_model: "llama3.2"     # Model for evaluation tasks

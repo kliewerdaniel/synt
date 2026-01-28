@@ -1,0 +1,17 @@
+# Pruning and promotion thresholds
+
+pruning_threshold: 0.3  # Threshold for pruning personas (0.0 to 1.0)
+promotion_threshold: 0.8  # Threshold for promoting personas (0.0 to 1.0)
+demotion_threshold: 0.5  # Threshold for demoting personas (0.0 to 1.0)
+activation_threshold: 0.6  # Threshold for activating personas (0.0 to 1.0)
+
+# Performance evaluation weights
+relevance_weight: 0.4
+consistency_weight: 0.3
+novelty_weight: 0.2
+grounding_weight: 0.1
+
+# Evolution parameters
+max_persona_count: 20  # Maximum number of active personas
+min_persona_count: 5   # Minimum number of active personas
+evolution_rate: 0.1     # Rate of persona evolution (0.0 to 1.0)
